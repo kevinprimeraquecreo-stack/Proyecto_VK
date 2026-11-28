@@ -49,7 +49,7 @@ def Actualizar_producto(stock):
 
     print("[1] Actualizar precio")
     print("[2] Actualizar cantidad")
-    opción = input("Selecciona una opción")
+    opción = input("Selecciona_una_opción")
 
     try:
         if opción == "1":
